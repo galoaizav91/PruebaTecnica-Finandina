@@ -1,0 +1,177 @@
+/*
+ * Archivo: styles.css
+ * Proyecto: PruebaTecnica-IngenieriaDatos
+ * Autor: Gustavo Loaiza
+ * Descripcion: Hoja de estilos principal, usando colores corporativos.
+*/
+
+:root {
+    --color-principal: #004098;
+    --color-fondo: #f4f6f9;
+    --color-texto: #333;
+    --color-acento: #0084ff;
+    --color-sombra: #0056b3;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    padding: 0;
+    margin: 0;
+}
+
+.header {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+.titulo-principal {
+    margin: 0;
+    font-size: 2.4em;
+    font-weight: 700;
+}
+
+.subtitulo-banco {
+    margin: 5px 0 0 0;
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Botones Principales (Parte 1, 2, 3) --- */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.menu-btn {
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: white;
+    background-color: var(--color-principal);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px var(--color-sombra);
+}
+
+.menu-btn:hover {
+    background-color: var(--color-acento);
+    transform: translateY(-2px);
+    box-shadow: 0 6px var(--color-sombra);
+}
+
+/* --- Títulos y Secciones --- */
+.titulo-seccion {
+    text-align: center;
+    color: var(--color-principal);
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.sub-menu-container {
+    display: none; 
+}
+
+.lista-preguntas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.pregunta-btn {
+    padding: 12px 15px;
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.pregunta-btn:hover {
+    background-color: #e9ecef;
+    border-color: var(--color-principal);
+}
+
+.btn-regresar {
+    background: none;
+    border: none;
+    color: var(--color-principal);
+    cursor: pointer;
+    margin-bottom: 15px;
+    font-size: 1em;
+}
+
+/* --- Contenido de Respuesta --- */
+.contenido-respuesta {
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.codigo-box {
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 4px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+}
+
+.justificacion {
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+    border-left: 3px solid var(--color-acento);
+    padding-left: 10px;
+}
+
+.nota-importante {
+    background-color: #e6f7ff; 
+    border-left: 5px solid var(--color-acento);
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+/* Estilos para la mini-aplicación */
+#app-participacion {
+    border: 1px solid #004098;
+    padding: 20px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+#app-participacion table {
+    border: 1px solid #ddd;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+#app-participacion th {
+    background-color: #f0f0f0;
+}
+#app-participacion th, #app-participacion td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}

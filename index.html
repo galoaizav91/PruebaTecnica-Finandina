@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba de Competencia Técnica - Ingeniería de Datos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="titulo-principal">Prueba de Competencia Técnica</h1>
+        <p class="subtitulo-banco">Banco Finandina | Competencia en Ingeniería de Datos</p>
+    </header>
+
+    <div class="main-container">
+        <div class="menu-container" id="menuPrincipal">
+            <button class="menu-btn" data-parte="1" onclick="mostrarMenuParte('Parte 1')">Parte 1: Consultas y Algoritmos</button>
+            <button class="menu-btn" data-parte="2" onclick="mostrarMenuParte('Parte 2')">Parte 2: Diseño de Bodega de Datos (DW)</button>
+            <button class="menu-btn" data-parte="3" onclick="mostrarMenuParte('Parte 3')">Parte 3: Conceptos Generales</button>
+        </div>
+
+        <h2 id="tituloSeccion" class="titulo-seccion"></h2>
+        
+        <div class="sub-menu-container" id="subMenuPreguntas">
+            <button class="btn-regresar" onclick="volverMenuPrincipal()">← Volver al Menú Principal</button>
+            <div id="listaPreguntas" class="lista-preguntas">
+                </div>
+        </div>
+
+        <div class="contenido-respuesta" id="contenidoRespuesta">
+            </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
